@@ -1,0 +1,59 @@
+{
+  "input": {
+    "files": 6,
+    "total_size": 4354,
+    "avg_file_size": 725.6666666666666
+  },
+  "ir_analysis": {
+    "total_nodes": 53,
+    "languages": {
+      "python": 6
+    },
+    "structures": {
+      "classes": 8,
+      "functions": 4,
+      "methods": 24,
+      "imports": 11
+    },
+    "global_patterns": 2,
+    "pattern_dict_size": 2
+  },
+  "compression": {
+    "original_size": 4354,
+    "compressed_size": 1513,
+    "manifest_size": 3514,
+    "total_size": 5027,
+    "compression_ratio": 3.2541106128550075,
+    "pattern_reuse": 5.5,
+    "ir_compression_gain": 96.22641509433963
+  },
+  "patterns": {
+    "total_patterns": 2,
+    "total_occurrences": 11,
+    "avg_occurrences": 5.5,
+    "top_patterns": [
+      {
+        "id": "@IR_PAT_0001",
+        "type": "ir_pattern",
+        "occurrences": 11,
+        "files": 5,
+        "compression": 1.2
+      },
+      {
+        "id": "@IR_PAT_0000",
+        "type": "ir_pattern",
+        "occurrences": 0,
+        "files": 0,
+        "compression": 0.056338028169014086
+      }
+    ]
+  },
+  "efficiency": {
+    "space_saved": -673,
+    "space_saved_pct": -15.457050987597611,
+    "bits_per_char": 2.779972439136426,
+    "entropy_reduction": 65.25034451079468,
+    "manifest_overhead": 232.25380039656312,
+    "effective_ratio": 0.866122936144818
+  }
+}

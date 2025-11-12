@@ -1,0 +1,119 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache and temporary files
+*.cache
+*.log
+*.tmp
+temp/
+tmp/
+
+# Redis dump
+dump.rdb
+
+# Local configuration
+.env
+.env.local
+config.local.py
+
+# Storage directories
+storage/
+cache/
+compressed_storage/
+
+# Test output
+test_output/
+test_results/
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# ChromaDB
+chroma_db/
+.chroma/
+chromadb/
+chromadb_*/
+**/chromadb/
+
+# PostgreSQL
+*.pgsql
+
+# Redis
+redis-stable/
+redis-stable.tar.gz
+
+# Large data files
+persistent_files/
+compression_history/
+pattern_cache/
+predictive_cache/
+frequent_patterns/
+.hydra_cache/
+.embedding_stats/
+
+# Database files
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# JSON results and reports
+*_results.json
+*_report.json
+
+# System files
+Thumbs.db
+desktop.ini
+
+# Streamlit
+.streamlit/secrets.toml

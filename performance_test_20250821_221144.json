@@ -1,0 +1,77 @@
+{
+  "aggressive": {
+    "original_size": 16350,
+    "compressed_size": 290,
+    "compression_ratio": 56.37931034482759,
+    "patterns_found": 501,
+    "processing_time": 0.05669069290161133,
+    "integrity_check": true,
+    "status": "PASS"
+  },
+  "cross_document": {
+    "documents_analyzed": 5,
+    "patterns_found": 1,
+    "compression_ratio": 1.0,
+    "processing_time": 0.0013134479522705078,
+    "top_patterns": 1,
+    "status": "PASS"
+  },
+  "learning": {
+    "predicted_strategy": "test_strategy",
+    "confidence": 1.0,
+    "total_samples": 30,
+    "strategies_learned": 1,
+    "improvement_trend": "improving",
+    "status": "PASS"
+  },
+  "cascaded": {
+    "mode": "balanced",
+    "stages": 3,
+    "original_size": 16350,
+    "final_size": 290,
+    "cumulative_ratio": 56.37931034482759,
+    "processing_time": 0.053812503814697266,
+    "avg_stage_time": 17.93535550435384,
+    "status": "PASS"
+  },
+  "predictive": {
+    "total_accesses": 20,
+    "unique_documents": 5,
+    "cache_hit_ratio": 0.0,
+    "prediction_accuracy": 0.7666666666666666,
+    "top_transitions": 5,
+    "status": "PASS"
+  },
+  "semantic": {
+    "original_size": 2475,
+    "compressed_size": 440,
+    "compression_ratio": 5.625,
+    "chunks": 18,
+    "clusters": 4,
+    "processing_time": 0.8643131256103516,
+    "embeddings_generated": 18,
+    "status": "PASS"
+  },
+  "pipeline": {
+    "compression_points": 7,
+    "decompression_points": 5,
+    "total_operations": 12,
+    "processing_time": 0.005888938903808594,
+    "status": "PASS"
+  },
+  "postgres": {
+    "connection": "SUCCESS",
+    "store_success": true,
+    "retrieval_success": true,
+    "stats_available": true,
+    "status": "PASS"
+  },
+  "stress": {
+    "original_size": 210000,
+    "compressed_size": 2112,
+    "compression_ratio": 99.43181818181819,
+    "processing_time": 9.399736404418945,
+    "throughput_mb_s": 0.02130608751445009,
+    "status": "PASS"
+  }
+}

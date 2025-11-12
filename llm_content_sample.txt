@@ -1,0 +1,51 @@
+# HydraCompress Context
+
+# === COMPRESSED CODE ===
+
+# ===== FILE: main.py =====
+def main():
+    """Main entry point for the application"""
+    print("Starting application")
+    processor = DataProcessor()
+    result = processor.run()
+    print(f"Result: {result}")
+    return result
+
+if __name__ == "__main__":
+    main()
+# ===== FILE: processor.py =====
+class DataProcessor:
+    """Processes data using various algorithms"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"verbose": True}
+    
+    def run(self):
+        """Execute the main processing pipeline"""
+        print("Processing data...")
+        if self.config.get("verbose"):
+            print(f"Processing {len(self.data)} items")
+        return self.process(self.data)
+    
+    def process(self, items):
+        """Apply transformation to items"""
+        results = []
+        for item in items:
+            result = self.transform(item)
+            results.append(result)
+        return results
+    
+    def transform(self, item):
+        """Transform a single item"""
+        return item * 2
+# ===== FILE: utils.py =====
+def validate_input(data):
+    """Validate input data"""
+    if not isinstance(data, list):
+        raise ValueError("Data must be a list")
+    return True
+
+def format_output(results):
+    """Format results for display"""
+    return ", ".join(str(r) for r in results)

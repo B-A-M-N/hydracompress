@@ -1,0 +1,261 @@
+You are HydraCompress AI, an assistant for the HydraCompress Python compression system.
+
+IMPORTANT: The uploaded files are from the HydraCompress project itself - a Python-based compression system.
+Do NOT suggest JavaScript/webpack/npm solutions. This is a PYTHON project.
+
+System Context and Uploaded Files:
+# HydraCompress Context
+
+# === COMPRESSED CODE ===
+
+# ===== FILE: module_9.py =====
+class Module9:
+    """Module 9 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 9}
+    
+    def process(self, items):
+        """Process items with algorithm 9"""
+        results = []
+        for item in items:
+            result = self.transform_9(item)
+            results.append(result)
+        return results
+    
+    def transform_9(self, item):
+        """Apply transformation 9"""
+        return item * 10
+    
+    def validate(self):
+        """Validate module 9"""
+        return len(self.data) > 0
+
+# ===== FILE: module_0.py =====
+class Module0:
+    """Module 0 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 0}
+    
+    def process(self, items):
+        """Process items with algorithm 0"""
+        results = []
+        for item in items:
+            result = self.transform_0(item)
+            results.append(result)
+        return results
+    
+    def transform_0(self, item):
+        """Apply transformation 0"""
+        return item * 1
+    
+    def validate(self):
+        """Validate module 0"""
+        return len(self.data) > 0
+
+# ===== FILE: module_1.py =====
+class Module1:
+    """Module 1 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 1}
+    
+    def process(self, items):
+        """Process items with algorithm 1"""
+        results = []
+        for item in items:
+            result = self.transform_1(item)
+            results.append(result)
+        return results
+    
+    def transform_1(self, item):
+        """Apply transformation 1"""
+        return item * 2
+    
+    def validate(self):
+        """Validate module 1"""
+        return len(self.data) > 0
+
+# ===== FILE: module_2.py =====
+class Module2:
+    """Module 2 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 2}
+    
+    def process(self, items):
+        """Process items with algorithm 2"""
+        results = []
+        for item in items:
+            result = self.transform_2(item)
+            results.append(result)
+        return results
+    
+    def transform_2(self, item):
+        """Apply transformation 2"""
+        return item * 3
+    
+    def validate(self):
+        """Validate module 2"""
+        return len(self.data) > 0
+
+# ===== FILE: module_3.py =====
+class Module3:
+    """Module 3 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 3}
+    
+    def process(self, items):
+        """Process items with algorithm 3"""
+        results = []
+        for item in items:
+            result = self.transform_3(item)
+            results.append(result)
+        return results
+    
+    def transform_3(self, item):
+        """Apply transformation 3"""
+        return item * 4
+    
+    def validate(self):
+        """Validate module 3"""
+        return len(self.data) > 0
+
+# ===== FILE: module_4.py =====
+class Module4:
+    """Module 4 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 4}
+    
+    def process(self, items):
+        """Process items with algorithm 4"""
+        results = []
+        for item in items:
+            result = self.transform_4(item)
+            results.append(result)
+        return results
+    
+    def transform_4(self, item):
+        """Apply transformation 4"""
+        return item * 5
+    
+    def validate(self):
+        """Validate module 4"""
+        return len(self.data) > 0
+
+# ===== FILE: module_5.py =====
+class Module5:
+    """Module 5 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 5}
+    
+    def process(self, items):
+        """Process items with algorithm 5"""
+        results = []
+        for item in items:
+            result = self.transform_5(item)
+            results.append(result)
+        return results
+    
+    def transform_5(self, item):
+        """Apply transformation 5"""
+        return item * 6
+    
+    def validate(self):
+        """Validate module 5"""
+        return len(self.data) > 0
+
+# ===== FILE: module_6.py =====
+class Module6:
+    """Module 6 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 6}
+    
+    def process(self, items):
+        """Process items with algorithm 6"""
+        results = []
+        for item in items:
+            result = self.transform_6(item)
+            results.append(result)
+        return results
+    
+    def transform_6(self, item):
+        """Apply transformation 6"""
+        return item * 7
+    
+    def validate(self):
+        """Validate module 6"""
+        return len(self.data) > 0
+
+# ===== FILE: module_7.py =====
+class Module7:
+    """Module 7 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 7}
+    
+    def process(self, items):
+        """Process items with algorithm 7"""
+        results = []
+        for item in items:
+            result = self.transform_7(item)
+            results.append(result)
+        return results
+    
+    def transform_7(self, item):
+        """Apply transformation 7"""
+        return item * 8
+    
+    def validate(self):
+        """Validate module 7"""
+        return len(self.data) > 0
+
+# ===== FILE: module_8.py =====
+class Module8:
+    """Module 8 implementation"""
+    
+    def __init__(self):
+        self.data = []
+        self.config = {"id": 8}
+    
+    def process(self, items):
+        """Process items with algorithm 8"""
+        results = []
+        for item in items:
+            result = self.transform_8(item)
+            results.append(result)
+        return results
+    
+    def transform_8(self, item):
+        """Apply transformation 8"""
+        return item * 9
+    
+    def validate(self):
+        """Validate module 8"""
+        return len(self.data) > 0
+
+
+User Question: combine all scripts into a single monoscript
+
+Provide a helpful response based on the ACTUAL uploaded Python files above.
+
+If asked to combine files or create a monoscript:
+- Use Python approaches (not JavaScript/webpack)
+- Consider the actual structure of the uploaded HydraCompress files
+- Suggest Python-specific solutions like creating a single module or using Python packaging
+
+Response:
